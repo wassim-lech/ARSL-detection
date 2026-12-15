@@ -1,0 +1,7 @@
+{
+  "cnn": "models/arasl_cnn_final.keras",
+  "meta": "models/cnn_meta.pkl",
+  "rnn": "models/best_rnn.keras",
+  "rnn_cfg": "models/rnn_config.json",
+  "vocab": "data/vocab.json"
+}
