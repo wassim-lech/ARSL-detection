@@ -110,6 +110,6 @@ python mcp_server/arsl_server.py config.example.json
 The server speaks MCP over stdio, so it is normally started by a client (`mcp.client.stdio.stdio_client`), as in notebook 03. Tested with `mcp` 2.x.
 
 ## Credits
-- Dataset: ArASL (Arabic Alphabet Sign Language) database, 54,049 images, 32 classes. Cite the original authors and the Kaggle mirror you used. <!-- add the exact citation -->
-- 20 k Arabic word list: <!-- state the source -->
-- Authors: <!-- your names -->
+- Dataset: ArASL (Arabic Alphabet Sign Language) database, 54,049 images, 32 classes from kaggle. <!-- add the exact citation -->
+
+- Authors: lecheb mohamed wassim, ait kaki lyes (edited using claude)
